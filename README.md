@@ -40,6 +40,7 @@ problems — without paywalls, complicated setup, or heavy servers.
 
 ### More public projects
 
+- [kavis-kitchen-billing](https://github.com/cchikkonam-gif/kavis-kitchen-billing) — shop billing software · [Live demo](https://cchikkonam-gif.github.io/kavis-kitchen-billing/)
 - [dangerxx-mic](https://github.com/cchikkonam-gif/dangerxx-mic)
 - [Mic-girlv2](https://github.com/cchikkonam-gif/Mic-girlv2)
 
