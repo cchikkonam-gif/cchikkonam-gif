@@ -40,6 +40,19 @@ Tamil captions for Shorts, Reels, class videos and YouTube.
 - ⬇️ Export Tamil SRT, Tanglish SRT, VTT and plain text
 - 🔒 No uploads, no accounts, no API keys — runs fully in your browser
 - 📱 Phone-first, built for creators editing on mobile
+- 📲 **Installable PWA — Android + iOS**, works offline after first load
+- 🌐 Live demo: https://cchikkonam-gif.github.io/tanglish-caption-studio/
+
+<p>
+  <img alt="Android PWA" src="https://img.shields.io/badge/Android-PWA-ff7a1a?style=for-the-badge&logo=android&logoColor=ffffff">
+  <img alt="iOS PWA" src="https://img.shields.io/badge/iOS-PWA-0b0b10?style=for-the-badge&logo=apple&logoColor=ffffff">
+  <img alt="Cross Platform" src="https://img.shields.io/badge/Cross-Platform-ff7a1a?style=for-the-badge">
+</p>
+
+### More public projects
+
+- [dangerxx-mic](https://github.com/cchikkonam-gif/dangerxx-mic)
+- [Mic-girlv2](https://github.com/cchikkonam-gif/Mic-girlv2)
 
 ## 🛠️ What I build
 
