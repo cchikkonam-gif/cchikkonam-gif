@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="Danger — Full Stack Developer and Tamil AI video creator">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb347"/><stop offset=".55" stop-color="#ff7a1a"/><stop offset="1" stop-color="#c75a08"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".88" cy="0" r=".8">
+      <stop offset="0" stop-color="#ff7a1a" stop-opacity=".4"/><stop offset="1" stop-color="#ff7a1a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="360" fill="#0b0b10"/>
+  <rect width="1280" height="360" fill="url(#glow)"/>
+  <rect x="0" y="352" width="1280" height="8" fill="url(#g)"/>
+  <!-- caption-bubble mark with D -->
+  <g transform="translate(72,62)">
+    <rect width="236" height="236" rx="52" fill="#12121a"/>
+    <rect x="8" y="8" width="220" height="220" rx="46" fill="none" stroke="url(#g)" stroke-width="5"/>
+    <path d="M44 54h148a20 20 0 0 1 20 20v78a20 20 0 0 1-20 20h-82l-43 35v-35H44a20 20 0 0 1-20-20V74a20 20 0 0 1 20-20z" fill="#ffffff"/>
+    <text x="118" y="150" text-anchor="middle" font-family="system-ui,'Segoe UI',Roboto,sans-serif" font-size="88" font-weight="900" fill="#0b0b10">D</text>
+    <rect x="70" y="164" width="96" height="13" rx="6.5" fill="url(#g)"/>
+  </g>
+  <text x="356" y="138" font-family="system-ui,'Segoe UI',Roboto,sans-serif" font-size="76" font-weight="900" fill="#f5f3ef" letter-spacing="2">DANGER</text>
+  <text x="360" y="192" font-family="system-ui,'Segoe UI',Roboto,sans-serif" font-size="30" font-weight="650" fill="#ffb347">Full Stack Developer · Tamil AI video creator</text>
+  <text x="360" y="240" font-family="system-ui,'Segoe UI',Roboto,sans-serif" font-size="24" fill="#a7a3b5">Building free tools for Tamil creators, students &amp; teachers</text>
+  <text x="360" y="292" font-family="system-ui,'Segoe UI',Roboto,sans-serif" font-size="22" font-weight="700" fill="#f5f3ef">Tanglish-la pesu. Tamil-la create pannu. 🔥</text>
+</svg>
